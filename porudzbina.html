@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naruči štampano izdanje | Marjan Mitrović</title>
+  <link rel="icon" href="images/novo-ropstvo-cover.jpg">
+  <link rel="stylesheet" href="porudzbina.css">
+  <script defer src="js/porudzbina.js"></script>
+</head>
+<body>
+  <header>
+    <a id="back" href="knjige.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 10H3m6-6-6 6 6 6"/></svg> <span id="back-label">Ostale knjige</span></a>
+    <nav aria-label="Jezik" id="languages">
+      <a href="porudzbina.html" lang="sr" aria-current="page">SR</a>
+      <a href="porudzbina.html?lang=en" lang="en">EN</a>
+      <a href="porudzbina.html?lang=cs" lang="cs">CZ</a>
+    </nav>
+  </header>
+
+  <main>
+    <figure id="preview" hidden>
+      <img id="cover" width="260" height="390" alt="">
+      <figcaption>
+        <div class="author">Marjan Mitrović</div>
+        <div id="book-title" aria-live="polite"></div>
+      </figcaption>
+    </figure>
+
+    <section>
+      <h1 data-text="title">Naruči štampano izdanje</h1>
+      <p id="intro" data-text="intro">Porudžbinu šalješ bez uplate. Dostupnost knjige i ukupnu cenu sa poštarinom potvrdićemo ti mejlom.</p>
+
+      <form id="order" action="https://formspree.io/f/xyzpljrg" method="post">
+        <input type="hidden" name="subject" value="Porudžbina štampanog izdanja">
+        <input type="hidden" name="Izdanje" value="Štampano">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+        <fieldset>
+          <div class="order-fields">
+            <label class="wide">
+              <span data-text="book">Knjiga</span>
+              <select id="book" name="Knjiga" required>
+                <option value="" data-text="choose">Izaberi knjigu</option>
+                <option data-id="novo_ropstvo" data-cover="Cover.png" value="Novo ropstvo">Novo ropstvo</option>
+                <option data-id="kapitalizam" data-cover="cover-kapitalizam.jpg" value="Kapitalizam: Anatomija moći i nejednakosti">Kapitalizam: Anatomija moći i nejednakosti</option>
+                <option data-id="lidice" data-cover="cover-lidice.jpg" value="Između Lidica i Praškog proleća">Između Lidica i Praškog proleća</option>
+                <option data-id="bekstvo" data-cover="cover-bekstvo.jpg" value="Bekstvo iz pakla">Bekstvo iz pakla</option>
+                <option data-id="plankova_suza" data-cover="cover-plankova-suza.jpg" value="Plankova suza">Plankova suza</option>
+              </select>
+            </label>
+            <label>
+              <span data-text="edition">Željeni jezik knjige</span>
+              <select id="edition" name="Željeni jezik" required>
+                <option value="Srpski" lang="sr">Srpski</option>
+                <option value="Engleski" lang="en">English</option>
+                <option value="Češki" lang="cs">Čeština</option>
+              </select>
+            </label>
+            <label>
+              <span data-text="copies">Broj primeraka</span>
+              <input id="copies" name="Broj primeraka" type="number" inputmode="numeric" min="1" step="1" value="1" required>
+            </label>
+
+            <h2 class="wide" data-text="delivery">Kontakt i dostava</h2>
+            <label>
+              <span data-text="name">Ime i prezime</span>
+              <input name="name" autocomplete="name" maxlength="100" pattern=".*\S.*" required>
+            </label>
+            <label>
+              <span data-text="email">E-mail</span>
+              <input name="email" type="email" autocomplete="email" maxlength="254" required>
+            </label>
+            <label>
+              <span data-text="street">Ulica i broj</span>
+              <input name="Ulica i broj" autocomplete="shipping address-line1" maxlength="160" pattern=".*\S.*" required>
+            </label>
+            <label>
+              <span data-text="city">Mesto</span>
+              <input name="Mesto" autocomplete="shipping address-level2" maxlength="100" pattern=".*\S.*" required>
+            </label>
+            <label>
+              <span data-text="zip">Poštanski broj</span>
+              <input name="Poštanski broj" autocomplete="shipping postal-code" maxlength="16" pattern=".*\S.*" required>
+            </label>
+            <label>
+              <span data-text="country">Država</span>
+              <input name="Država" autocomplete="shipping country-name" maxlength="100" pattern=".*\S.*" required>
+            </label>
+            <details class="wide">
+              <summary data-text="note">Dodaj napomenu (opciono)</summary>
+              <textarea name="Napomena" aria-label="Napomena" rows="3" maxlength="1000"></textarea>
+            </details>
+            <button class="wide" type="submit" data-text="send">Pošalji porudžbinu</button>
+          </div>
+        </fieldset>
+        <p id="error" role="alert" hidden>
+          <span data-text="error">Nismo mogli da potvrdimo prijem. Podaci su ostali u obrascu. Pokušaj ponovo ili pošalji porudžbinu na</span>
+          <a id="mail" href="mailto:marjan.posao@gmail.com">marjan.posao@gmail.com</a>.
+        </p>
+      </form>
+
+      <div id="success" tabindex="-1" hidden>
+        <h1 data-text="success">Porudžbina je poslata</h1>
+        <p id="summary"></p>
+        <p data-text="next">Hvala! Sačekaj mejl sa potvrdom dostupnosti i cenom sa poštarinom pre bilo kakve uplate.</p>
+        <a href="knjige.html" data-text="more">Pogledaj ostale knjige</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

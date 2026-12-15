@@ -26,7 +26,7 @@
     .container{width:min(900px,92vw);margin:0 auto;position:relative;z-index:1;}
     header{position:sticky;top:0;z-index:10;backdrop-filter:blur(6px);border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 85%, transparent)}
     .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-    .nav-actions{display:flex;align-items:center;gap:10px}
+    .nav-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
     .btn,.chip{border:1px solid var(--border);border-radius:12px;padding:8px 14px;font-weight:600;text-decoration:none}
     .btn{background:#111827;color:#fff}
     .chip{background:var(--card);color:var(--text)}
@@ -37,6 +37,7 @@
     .excerpt{background:var(--card);border:1px solid var(--border);padding:20px;border-radius:12px;white-space:pre-wrap;position:relative;z-index:1;}
     footer{border-top:1px solid var(--border);padding:24px 0;margin-top:40px;text-align:center;color:var(--muted);position:relative;z-index:1;}
   </style>
+<link rel="stylesheet" href="naruci.css">
 </head>
 <body>
   <header>
@@ -50,6 +51,7 @@
         </nav>
         <a class="btn" href="galerija_cz.html">Galerie</a>
         <a class="btn" href="placanje_cz.html">Koupit EPUB</a>
+        <a class="btn print-order compact" href="porudzbina.html?knjiga=novo_ropstvo&amp;lang=cs">Tištěná kniha</a>
       </div>
     </div>
   </header>
@@ -79,6 +81,9 @@ Ilija mlčel. Marko řekl: „A my vás zažalujeme za nátlak, porušení práv
 Žena se nepohnula. Jen řekla: „Tohle neskončí tak, jak si myslíte.“
 
 Jelena k ní přistoupila, pomalu, beze strachu: „Možná. Ale už nebudeme žít na kolenou. Když bude třeba, všichni odejdeme. Ale vám zůstane továrna prázdná.“
+    </div>
+    <div class="edition-actions" style="margin-top:20px">
+      <a class="btn print-order" href="porudzbina.html?knjiga=novo_ropstvo&amp;lang=cs">Objednat tištěnou knihu</a>
     </div>
   </main>
 
