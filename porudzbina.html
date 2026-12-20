@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Naruči štampano izdanje | Marjan Mitrović</title>
-  <link rel="icon" href="images/novo-ropstvo-cover.jpg">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="stylesheet" href="porudzbina.css">
   <script defer src="js/porudzbina.js"></script>
 </head>
@@ -20,7 +20,10 @@
 
   <main>
     <figure id="preview" hidden>
-      <img id="cover" width="260" height="390" alt="">
+      <picture style="display:contents">
+        <source id="cover-webp" type="image/webp" sizes="(max-width: 850px) 78px, 260px">
+        <img id="cover" width="260" height="390" alt="" fetchpriority="high">
+      </picture>
       <figcaption>
         <div class="author">Marjan Mitrović</div>
         <div id="book-title" aria-live="polite"></div>

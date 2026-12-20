@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nové otroctví — Platba</title>
   <meta name="description" content="Platba za EPUB vydání — převodem nebo přes QR kód." />
-  <link rel="icon" href="images/CoverCZ.png" />
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <style>
     *,*::before,*::after{box-sizing:border-box}
     :root{--bg:#f8f8f8;--text:#1a1a1a;--muted:#6b7280;--card:#fff;--border:#e5e7eb;--accent:#0ea5e9}
@@ -18,7 +18,7 @@
     .container{width:min(900px,92vw);margin:0 auto}
     header{position:sticky;top:0;z-index:10;backdrop-filter:blur(8px);border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 85%, transparent)}
     .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-    .nav-actions{display:flex;align-items:center;gap:10px}
+    .nav-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
     .btn,.chip{border:1px solid var(--border);border-radius:12px;padding:8px 14px;font-weight:600;text-decoration:none}
     .btn{background:#111827;color:#fff}.btn-outline{background:var(--card);color:var(--text)}
     main{padding:28px 0 48px}
@@ -34,7 +34,7 @@
 <body>
   <header>
     <div class="container nav">
-      <a href="index_cz.html"><img src="images/CoverCZ.png" alt="Obálka" style="height:48px;border-radius:6px"></a>
+      <a href="index_cz.html"><picture><source type="image/webp" srcset="images/webp/cover-cz-96.webp"><img src="images/cover-cz.png" alt="Obálka" width="32" height="48" style="border-radius:6px"></picture></a>
       <div class="nav-actions">
         <nav aria-label="Jazyk" class="lang-switch" style="display:flex;gap:6px">
           <a class="chip" href="placanje.html" lang="sr">SR</a>
@@ -71,7 +71,7 @@
       <article class="card">
         <h3 style="margin-top:0">Zaplaťte naskenováním QR kódu</h3>
         <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
-          <img class="fx-tilt" src="images/qrkod.jpg" alt="QR kód pro platbu" width="220" height="220" style="border:1px solid var(--border);border-radius:12px;background:#fff;padding:6px">
+          <img class="fx-tilt" src="images/qrkod.jpg" loading="lazy" decoding="async" alt="QR kód pro platbu" width="220" height="220" style="border:1px solid var(--border);border-radius:12px;background:#fff;padding:6px">
           <p class="muted">Otevřete mobilní banku a naskenujte QR kód. Platební údaje se vyplní automaticky.</p>
         </div>
       </article>

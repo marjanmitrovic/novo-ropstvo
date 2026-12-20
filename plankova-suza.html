@@ -38,7 +38,7 @@ header{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--border);ba
 main{padding:28px 0 48px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
 .ps-hero{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:center}
-.ps-cover img{width:100%;border-radius:16px;border:1px solid var(--border)}
+.ps-cover img{width:100%;height:auto;border-radius:16px;border:1px solid var(--border)}
 .ps-gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:12px}
 .ps-shot{grid-column:span 4}
 .ps-shot img{width:100%;height:260px;object-fit:cover;border-radius:12px;border:1px solid var(--border);cursor:pointer}
@@ -50,7 +50,7 @@ footer{text-align:center;border-top:1px solid var(--border);padding:24px 0;margi
 .lightbox img{max-width:90vw;max-height:85vh;border-radius:12px;border:1px solid rgba(255,255,255,.2)}
 .lb-close{position:absolute;top:20px;right:30px;font-size:32px;cursor:pointer;color:white}
 
-@media(max-width:900px){.ps-hero{grid-template-columns:1fr}.ps-shot{grid-column:span 6}}
+@media(max-width:900px){.ps-hero{grid-template-columns:minmax(0,1fr)}.ps-shot{grid-column:span 6}}
 @media(max-width:520px){.ps-shot{grid-column:span 12}}
 </style>
 <link rel="stylesheet" href="naruci.css">
@@ -60,7 +60,7 @@ footer{text-align:center;border-top:1px solid var(--border);padding:24px 0;margi
 
 <header>
 <div class="container nav">
-<a href="index.html"><img src="images/Cover.png" style="height:48px;border-radius:6px"></a>
+<a href="index.html"><picture><source type="image/webp" srcset="images/webp/Cover-96.webp"><img src="images/Cover.png" alt="Korica" width="32" height="48" style="border-radius:6px"></picture></a>
 <div class="nav-actions">
 <nav>
 <a class="chip" href="plankova-suza.html">SR</a>
@@ -81,7 +81,10 @@ footer{text-align:center;border-top:1px solid var(--border);padding:24px 0;margi
 <section class="card">
 <div class="ps-hero">
 <div class="ps-cover">
-<img src="images/cover-plankova-suza.jpg">
+<picture>
+  <source type="image/webp" srcset="images/webp/cover-plankova-suza-320.webp 320w, images/webp/cover-plankova-suza-480.webp 480w, images/webp/cover-plankova-suza-640.webp 640w, images/webp/cover-plankova-suza-960.webp 960w" sizes="(max-width: 900px) calc(92vw - 38px), 260px">
+  <img src="images/cover-plankova-suza.jpg" alt="Plankova suza – korice" width="640" height="960" fetchpriority="high">
+</picture>
 </div>
 <div>
 <h1>Plankova suza</h1>
@@ -102,13 +105,41 @@ Kada nauka dotakne Planckovu granicu — otvara se pitanje: da li je naš univer
 <h2>Galerija</h2>
 
 <div class="ps-gallery">
-<figure class="ps-shot"><img src="images/plankova-suza/01.png"></figure>
-<figure class="ps-shot"><img src="images/plankova-suza/02.png"></figure>
-<figure class="ps-shot"><img src="images/plankova-suza/03.png"></figure>
-<figure class="ps-shot"><img src="images/plankova-suza/04.png"></figure>
-<figure class="ps-shot"><img src="images/plankova-suza/05.png"></figure>
 <figure class="ps-shot">
-<img src="images/plankova-suza/06.png">
+  <picture>
+    <source type="image/webp" srcset="images/webp/plankova-suza/01-thumb.webp">
+    <img src="images/plankova-suza/01.png" data-full="images/webp/plankova-suza/01.webp" alt="Plankova suza – ilustracija 1" loading="lazy" decoding="async" width="1024" height="1536">
+  </picture>
+</figure>
+<figure class="ps-shot">
+  <picture>
+    <source type="image/webp" srcset="images/webp/plankova-suza/02-thumb.webp">
+    <img src="images/plankova-suza/02.png" data-full="images/webp/plankova-suza/02.webp" alt="Plankova suza – ilustracija 2" loading="lazy" decoding="async" width="1024" height="1536">
+  </picture>
+</figure>
+<figure class="ps-shot">
+  <picture>
+    <source type="image/webp" srcset="images/webp/plankova-suza/03-thumb.webp">
+    <img src="images/plankova-suza/03.png" data-full="images/webp/plankova-suza/03.webp" alt="Plankova suza – ilustracija 3" loading="lazy" decoding="async" width="1024" height="1536">
+  </picture>
+</figure>
+<figure class="ps-shot">
+  <picture>
+    <source type="image/webp" srcset="images/webp/plankova-suza/04-thumb.webp">
+    <img src="images/plankova-suza/04.png" data-full="images/webp/plankova-suza/04.webp" alt="Plankova suza – ilustracija 4" loading="lazy" decoding="async" width="1024" height="1536">
+  </picture>
+</figure>
+<figure class="ps-shot">
+  <picture>
+    <source type="image/webp" srcset="images/webp/plankova-suza/05-thumb.webp">
+    <img src="images/plankova-suza/05.png" data-full="images/webp/plankova-suza/05.webp" alt="Plankova suza – ilustracija 5" loading="lazy" decoding="async" width="1024" height="1536">
+  </picture>
+</figure>
+<figure class="ps-shot">
+  <picture>
+    <source type="image/webp" srcset="images/webp/plankova-suza/06-thumb.webp">
+    <img src="images/plankova-suza/06.png" data-full="images/webp/plankova-suza/06.webp" alt="Plankova suza – ilustracija 6" loading="lazy" decoding="async" width="1536" height="1024">
+  </picture>
 <figcaption style="margin-top:8px;color:var(--muted);font-size:0.9rem;">
 Dr. Vukadin Ristić, Dr. Lea Morgenstern, Dr. Hartmann, tehničar Jonas
 </figcaption>
@@ -147,7 +178,10 @@ Dr. Vukadin Ristić, Dr. Lea Morgenstern, Dr. Hartmann, tehničar Jonas
 
 <div class="lightbox" id="lightbox">
 <span class="lb-close" id="lbClose">×</span>
-<img id="lbImg">
+<picture>
+  <source id="lbSource" type="image/webp">
+  <img id="lbImg" alt="" decoding="async" fetchpriority="high">
+</picture>
 </div>
 
 <script>
@@ -156,18 +190,26 @@ document.getElementById('year').textContent=new Date().getFullYear();
 const images=document.querySelectorAll('.ps-shot img');
 const lightbox=document.getElementById('lightbox');
 const lbImg=document.getElementById('lbImg');
+const lbSource=document.getElementById('lbSource');
 const lbClose=document.getElementById('lbClose');
 
-images.forEach(img=>{
-img.addEventListener('click',()=>{
-lbImg.src=img.src;
-lightbox.classList.add('open');
-});
+images.forEach(img => {
+  img.addEventListener('click', () => {
+    lbSource.srcset = img.dataset.full;
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lightbox.classList.add('open');
+  });
 });
 
-lbClose.addEventListener('click',()=>lightbox.classList.remove('open'));
-lightbox.addEventListener('click',(e)=>{
-if(e.target===lightbox){lightbox.classList.remove('open')}
+function closeImage() {
+  lightbox.classList.remove('open');
+  lbImg.removeAttribute('src');
+  lbSource.removeAttribute('srcset');
+}
+lbClose.addEventListener('click', closeImage);
+lightbox.addEventListener('click', event => {
+  if (event.target === lightbox) closeImage();
 });
 </script>
 

@@ -8,7 +8,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nové otroctví — Galerie</title>
-<link rel="icon" href="images/cover-cz.png">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preload" as="image" type="image/webp" href="images/webp/galerija/skica3-thumb.webp" fetchpriority="high">
+<script defer src="js/galerija.js"></script>
 <style>
   :root{--bg:#0b0c0e;--text:#e6e7e9;--muted:#9aa0a6;--card:#111214;--border:#23262a;--accent:#38bdf8}
   *{box-sizing:border-box}
@@ -44,16 +46,7 @@
 <header>
   <div class="container nav">
     <a href="index_cz.html">
-      <img
-        src="images/cover-cz.png"
-        alt="Obálka"
-        style="height:48px;border-radius:6px"
-        width="48"
-        height="48"
-        loading="eager"
-        decoding="async"
-        fetchpriority="high"
-      >
+      <picture><source type="image/webp" srcset="images/webp/cover-cz-96.webp"><img src="images/cover-cz.png" alt="Obálka" width="32" height="48" style="border-radius:6px"></picture>
     </a>
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
       <nav aria-label="Jazyk" style="display:flex;gap:6px">
@@ -73,53 +66,19 @@
 <main class="container">
   <h1>Galerie</h1>
   <p class="lede">Skici a ilustrace. Kliknutím na obrázek jej zvětšíte.</p>
-  <div id="gallery" class="grid" role="list"></div>
+  <div id="gallery" data-label="Skica" data-exclude="1,2,7,9,30" class="grid" role="list"></div>
 </main>
 
 <div id="lightbox" class="lb" aria-hidden="true">
   <button class="close" aria-label="Zavřít">✕</button>
   <button class="prev" aria-label="Předchozí">←</button>
-  <img alt="Zvětšený obrázek" decoding="async">
+  <picture>
+    <source type="image/webp">
+    <img alt="Zvětšený obrázek" decoding="async" fetchpriority="high">
+  </picture>
   <button class="next" aria-label="Další">→</button>
 </div>
 
-<script>
-  const IMG_PATH='images', START=1, END=30;
-  const EXCLUDE=new Set([1,2,7,9,30]);
-  const gallery=document.getElementById('gallery'); const items=[];
-
-  for(let i=START;i<=END;i++){
-    if(EXCLUDE.has(i)) continue;
-    const src=`${IMG_PATH}/skica${i}.png`;
-    items.push(src);
-
-    const a=document.createElement('a');
-    a.href=src; a.className='card'; a.setAttribute('role','listitem');
-    a.innerHTML=`
-      <img
-        src="${src}"
-        alt="Skica ${i}"
-        loading="lazy"
-        decoding="async"
-        fetchpriority="low"
-        width="360"
-        height="180"
-      >
-      <span class="cap">#${i}</span>
-    `;
-    a.addEventListener('click',e=>{e.preventDefault();openLb(items.length-1);});
-    gallery.appendChild(a);
-  }
-
-  const lb=document.getElementById('lightbox'), img=lb.querySelector('img');
-  const c=lb.querySelector('.close'), p=lb.querySelector('.prev'), n=lb.querySelector('.next'); let idx=0;
-  function openLb(i){idx=i;img.src=items[idx];lb.classList.add('open');lb.setAttribute('aria-hidden','false');}
-  function closeLb(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');img.src='';}
-  function prev(){idx=(idx-1+items.length)%items.length;img.src=items[idx];}
-  function next(){idx=(idx+1)%items.length;img.src=items[idx];}
-  c.onclick=closeLb;p.onclick=prev;n.onclick=next;lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
-  addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return; if(e.key==='Escape')closeLb(); if(e.key==='ArrowLeft')prev(); if(e.key==='ArrowRight')next();});
-</script>
 </body>
 </html>
 

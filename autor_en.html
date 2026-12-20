@@ -9,7 +9,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>About the Author — New Slavery</title>
   <meta name="description" content="About the author of the novel New Slavery — Marjan Mitrović." />
-  <link rel="icon" href="images/CoverEN.png" />
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <style>
     body {
       margin:0;
@@ -18,7 +18,7 @@
       color:#e6e7e9;
       line-height:1.7;
     }
-    .container {width:min(900px,92vw);margin:0 auto;padding:20px}
+    .container {width:min(900px,92vw,calc(100% - 40px));margin:0 auto;padding:20px}
     header {padding:14px 0;border-bottom:1px solid #23262a}
     a {color:#38bdf8;text-decoration:none}
     h1 {margin-top:0}
@@ -33,7 +33,10 @@
 
   <main class="container">
     <h1>About the Author</h1>
-    <img src="images/autor.jpg" alt="Marjan Mitrović">
+    <picture>
+      <source type="image/webp" srcset="images/webp/autor.webp">
+      <img src="images/autor.jpg" alt="Marjan Mitrović" width="420" height="585" style="height:auto">
+    </picture>
     <p>
       Marjan Mitrović (1979) is a writer and football referee, currently living in Prague.
       He actively engages with themes of labor, class struggle, and social relations.

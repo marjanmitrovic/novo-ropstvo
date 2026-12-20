@@ -4,6 +4,7 @@
   const edition = document.getElementById('edition');
   const preview = document.getElementById('preview');
   const cover = document.getElementById('cover');
+  const webp = document.getElementById('cover-webp');
   const title = document.getElementById('book-title');
   const back = document.getElementById('back');
   const submit = form.querySelector('button');
@@ -72,6 +73,10 @@
     preview.hidden = !id;
     if (id) {
       title.textContent = label;
+      if (webp) {
+        const base = 'images/webp/' + image.replace(/\.\w+$/, '');
+        webp.srcset = [320, 480, 640].map(width => base + '-' + width + '.webp ' + width + 'w').join(', ');
+      }
       cover.src = 'images/' + image;
       form.elements.subject.value = 'Porudžbina štampanog izdanja – ' + option.value;
     }

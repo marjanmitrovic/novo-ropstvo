@@ -99,7 +99,7 @@
 <body>
   <header>
     <div class="container nav">
-      <a href="index.html"><img src="images/Cover.png" alt="Korica" style="height:48px;border-radius:6px"></a>
+      <a href="index.html"><picture><source type="image/webp" srcset="images/webp/Cover-96.webp"><img src="images/Cover.png" alt="Korica" width="32" height="48" style="border-radius:6px"></picture></a>
       <div class="nav-actions">
         <a class="btn btn-outline" href="knjige.html">Ostale knjige</a>
         <a class="btn btn-outline" href="galerija.html">Galerija</a>
@@ -114,7 +114,10 @@
     <section class="card">
       <div class="ex-hero">
         <div class="ex-cover">
-          <img src="images/cover-lidice.jpg" alt="Između Lidica i Praškog proleća – korice">
+          <picture>
+            <source type="image/webp" srcset="images/webp/cover-lidice-320.webp 320w, images/webp/cover-lidice-480.webp 480w, images/webp/cover-lidice-640.webp 640w" sizes="(max-width: 900px) 260px, 240px">
+            <img src="images/cover-lidice.jpg" alt="Između Lidica i Praškog proleća – korice" width="640" height="960" fetchpriority="high">
+          </picture>
         </div>
         <div>
           <h1 style="margin:0 0 8px">Između Lidica i Praškog proleća</h1>

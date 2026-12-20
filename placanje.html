@@ -2,7 +2,7 @@
 <html lang="sr" data-theme="light">
 <head>
 <meta property="og:title" content="Novo Ropstvo – Marjan Mitrović">
-<meta property="og:image" content="http://marjanmitrovic.github.io/novo-ropstvo/images/cover.png">
+<meta property="og:image" content="http://marjanmitrovic.github.io/novo-ropstvo/images/Cover.png">
 <meta property="og:description" content="Zvanična stranica romana 'Novo Ropstvo'.">
 
 <link rel="alternate" href="http://marjanmitrovic.github.io/novo-ropstvo/index.html" hreflang="sr" />
@@ -13,17 +13,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Novo ropstvo — Plaćanje</title>
   <meta name="description" content="Plaćanje EPUB izdanja romana Novo ropstvo — Paysend, prenos, QR." />
-  <link rel="icon" href="images/Cover.png" />
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <style>
     *,*::before,*::after{box-sizing:border-box}
     :root{--bg:#f8f8f8;--text:#1a1a1a;--muted:#6b7280;--card:#fff;--border:#e5e7eb;--accent:#0ea5e9}
     html.dark{--bg:#0b0c0e;--text:#e6e7e9;--muted:#9aa0a6;--card:#111214;--border:#23262a;--accent:#38bdf8}
     body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Arial;background:var(--bg);color:var(--text);line-height:1.7}
-    body::before{content:"";position:fixed;inset:0;background:url('images/Cover.png') center/contain no-repeat;opacity:.05;z-index:0}
+    body::before{content:"";position:fixed;inset:0;background:url('images/webp/Cover-320.webp') center/contain no-repeat;opacity:.05;z-index:0}
     .container{width:min(900px,92vw);margin:0 auto;position:relative;z-index:1}
     header{position:sticky;top:0;z-index:10;backdrop-filter:blur(8px);border-bottom:1px solid var(--border);background:color-mix(in srgb,var(--bg) 85%, transparent)}
     .nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
-    .nav-actions{display:flex;align-items:center;gap:10px}
+    .nav-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
     .btn,.chip{border:1px solid var(--border);border-radius:12px;padding:8px 14px;font-weight:600;text-decoration:none}
     .btn{background:#111827;color:#fff}.btn-outline{background:var(--card);color:var(--text)}
     main{padding:28px 0 48px}
@@ -43,7 +43,7 @@
 <body>
   <header>
     <div class="container nav">
-      <a href="index.html"><img src="images/Cover.png" alt="Korica mala" style="height:48px;border-radius:6px"></a>
+      <a href="index.html"><picture><source type="image/webp" srcset="images/webp/Cover-96.webp"><img src="images/Cover.png" alt="Korica mala" width="32" height="48" style="border-radius:6px"></picture></a>
       <div class="nav-actions">
         <nav aria-label="Jezik" style="display:flex;gap:6px">
           <a class="chip" href="placanje.html" lang="sr" aria-current="true">SR</a>
@@ -87,7 +87,7 @@
       <article class="card">
         <h3 style="margin-top:0">Plati skeniranjem QR koda</h3>
         <div class="qr" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
-          <img class="fx-tilt" src="images/qrkod.jpg" alt="QR kod za uplatu" width="220" height="220" style="border:1px solid var(--border);border-radius:12px;background:#fff;padding:6px">
+          <img class="fx-tilt" src="images/qrkod.jpg" loading="lazy" decoding="async" alt="QR kod za uplatu" width="220" height="220" style="border:1px solid var(--border);border-radius:12px;background:#fff;padding:6px">
           <p class="muted">Otvori mobilnu banku i skeniraj QR kod. Podaci za uplatu se popunjavaju automatski.</p>
         </div>
       </article>

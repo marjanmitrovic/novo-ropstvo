@@ -35,7 +35,7 @@
     "name": "Marjan Mitrović"
   },
   "url": "https://marjanmitrovic.github.io/novo-ropstvo/",
-  "image": "https://marjanmitrovic.github.io/novo-ropstvo/images/cover.png",
+  "image": "https://marjanmitrovic.github.io/novo-ropstvo/images/Cover.png",
   "description": "Roman o modernom kapitalizmu, otuđenju i borbi radničke klase.",
   "inLanguage": "sr",
   "genre": "Društvena fikcija",
@@ -55,7 +55,7 @@
 <!-- Open Graph (za deljenje na društvenim mrežama) -->
 <meta property="og:title" content="Novo Ropstvo – Roman Marjana Mitrovića">
 <meta property="og:description" content="Roman o modernom kapitalizmu, otuđenju i borbi radničke klase.">
-<meta property="og:image" content="https://marjanmitrovic.github.io/novo-ropstvo/images/cover.png">
+<meta property="og:image" content="https://marjanmitrovic.github.io/novo-ropstvo/images/Cover.png">
 <meta property="og:url" content="https://marjanmitrovic.github.io/novo-ropstvo/index.html">
 <meta property="og:type" content="website">
 
@@ -63,12 +63,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Novo Ropstvo – Roman Marjana Mitrovića">
 <meta name="twitter:description" content="Zvanični sajt romana 'Novo Ropstvo' – Knjiga o radu, kapitalizmu i slobodi.">
-<meta name="twitter:image" content="https://marjanmitrovic.github.io/novo-ropstvo/images/cover.png">
+<meta name="twitter:image" content="https://marjanmitrovic.github.io/novo-ropstvo/images/Cover.png">
 
 <!-- Canonical URL -->
 <link rel="canonical" href="https://marjanmitrovic.github.io/novo-ropstvo/index.html">
 
-  <link rel="icon" href="images/Cover.png" />
   <style>
     *,*::before,*::after{box-sizing:border-box}
     :root{--bg:#0b0c0e;--text:#e6e7e9;--muted:#9aa0a6;--card:#111214;--border:#23262a;--accent:#38bdf8}
@@ -197,7 +196,7 @@
 <body>
   <header>
     <div class="container nav">
-      <a href="index.html"><img src="images/Cover.png" alt="Korica" style="height:48px;border-radius:6px"></a>
+      <a href="index.html"><picture><source type="image/webp" srcset="images/webp/Cover-96.webp"><img src="images/Cover.png" alt="Korica" width="32" height="48" style="border-radius:6px"></picture></a>
       <div class="nav-actions">
         <nav aria-label="Jezik" style="display:flex;gap:6px">
           <a class="chip" href="index.html" aria-current="true">SR</a>
@@ -224,7 +223,10 @@
   <main class="container">
     <section class="hero">
       <div class="hero-img">
-        <img src="images/Cover.png" alt="Korica knjige Novo ropstvo">
+        <picture>
+          <source type="image/webp" srcset="images/webp/Cover-320.webp 320w, images/webp/Cover-480.webp 480w, images/webp/Cover-640.webp 640w" sizes="(max-width: 820px) 230px, 300px">
+          <img src="images/Cover.png" alt="Korica knjige Novo ropstvo" width="640" height="960" fetchpriority="high">
+        </picture>
       </div>
       <div class="hero-text">
         <h1>Novo ropstvo</h1>
@@ -267,7 +269,7 @@
     <div>© <span id="year"></span> Novo ropstvo. Sva prava zadržana.</div>
     <div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:8px">
       <a href="https://www.tiktok.com/@novoropstvo?_t=ZN-8zR3TlWo6B4&_r=1" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:600">TikTok</a>
-      <img src="images/tiktok-qr.png" alt="TikTok QR" width="120" height="120" style="border:1px solid var(--border);border-radius:8px;background:#fff;padding:6px">
+      <img loading="lazy" decoding="async" src="images/tiktok-qr.png" alt="TikTok QR" width="120" height="120" style="border:1px solid var(--border);border-radius:8px;background:#fff;padding:6px">
     </div>
   </footer>
 
@@ -281,7 +283,7 @@
   <!-- Slajd 1 — glavna knjiga -->
   <div class="banner-slide active">
     <div class="banner-content">
-      <img src="images/novo-ropstvo-cover.jpg" alt="Novo ropstvo - Marjan Mitrović" class="book-cover">
+      <img src="images/novo-ropstvo-cover.jpg" alt="Novo ropstvo - Marjan Mitrović" class="book-cover" width="99" height="150" loading="lazy" decoding="async" fetchpriority="low">
       <div class="sponsor-text">
         <h3>📘 Roman „Novo ropstvo“</h3>
         <p>Roman o savremenom radu, moći i otporu.  
@@ -294,7 +296,7 @@
   <!-- Slajd 2 — nova knjiga -->
   <div class="banner-slide">
     <div class="banner-content">
-      <img src="images/kapitalizam-cover.jpg" alt="Kapitalizam — Anatomija moći i nejednakosti" class="book-cover">
+      <img src="images/kapitalizam-cover.jpg" alt="Kapitalizam — Anatomija moći i nejednakosti" class="book-cover" width="99" height="150" loading="lazy" decoding="async" fetchpriority="low">
       <div class="sponsor-text">
         <h3>📙 Nova knjiga: „Kapitalizam — Anatomija moći i nejednakosti“</h3>
         <p>Analiza globalnog sistema eksploatacije i nejednakosti — nastavak „Novog ropstva“.</p>
@@ -306,7 +308,7 @@
   <!-- Slajd 3 — film -->
   <div class="banner-slide">
     <div class="banner-content">
-      <img src="images/baner-film.jpg" alt="Film Novo ropstvo" class="book-cover">
+      <img src="images/baner-film.jpg" alt="Film Novo ropstvo" class="book-cover" width="99" height="150" loading="lazy" decoding="async" fetchpriority="low">
       <div class="sponsor-text">
         <h3>🎥 Film „Novo ropstvo“ — uskoro</h3>
         <p>Filmska adaptacija romana — pogledaj prve scene i kadrove sa snimanja.</p>
